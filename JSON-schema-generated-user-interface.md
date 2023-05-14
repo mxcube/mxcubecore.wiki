@@ -24,25 +24,36 @@ This contains all the widgets, and the UI creation function (create_widgets) tha
 ### PreCharacterisation
 
 Called from query_pre_strategy_params
+![PreCharacterisation](https://github.com/mxcube/mxcubecore/assets/9820176/8ef76642-a683-472a-9d56-ca2ec5801404)
+
 
 ### Characterisation
+
 Called from query_collection_strategy
+![Characterisation](https://github.com/mxcube/mxcubecore/assets/9820176/d8087735-d333-43fc-98ff-75551323cb6c)
+
 
 ### PreAcquisition
 
 Called from query_pre_strategy_params
 
 Note that row 8 is selected (automatically).
+![PreAcquisition](https://github.com/mxcube/mxcubecore/assets/9820176/44646400-5971-4d9a-916a-880d719c4e04)
+
 
 ### Acquisition
 
 Called from query_collection_strategy
+![Acquisition](https://github.com/mxcube/mxcubecore/assets/9820176/30d06d07-d366-4e53-a26a-5996ad67f1ab)
+
 
 ### PreAcquisition_2
 
 Called from query_pre_strategy_params
 
 Values have been edited, most recently ‘Peak energy (in orange). The resolution is set to an illegal value, hence the red colour coding and the blanking of the Continue button.
+![PreAcquisition_2](https://github.com/mxcube/mxcubecore/assets/9820176/7f505a89-ee64-4f20-904f-73970d59a5be)
+
 
 ### Acquisition_2
 
@@ -50,16 +61,14 @@ Called from query_collection_strategy
 
 This being a MAD experiment, two additional wavelengths are shown in the UI.
 The dose and dose budget fields are coloured yellow as a warning because after increasing the default transmission value, the dose value is higher than the dose budget. Note that the Continue button is still active. This is done through update functions.
+![Acquisition_2](https://github.com/mxcube/mxcubecore/assets/9820176/2276dfce-c161-4b1c-9dac-91c8c7ce244c)
+
 
 ### PreDiffractometerCalibration
 
 Called from query_pre_strategy_params
 
 Note that cell parameters are editable in this version (and have been edited in the snapshot, most recent edit showing in orange).
-![PreCharacterisation](https://github.com/mxcube/mxcubecore/assets/9820176/2163c3b7-85f4-497f-9013-85d723181406)
-![Characterisation](https://github.com/mxcube/mxcubecore/assets/9820176/11309867-7f0f-4385-8f79-a4c2be047652)
-![PreAcquisition](https://github.com/mxcube/mxcubecore/assets/9820176/9abdc37a-57f9-49da-b7cf-a791d38651cf)
-![Acquisition](https://github.com/mxcube/mxcubecore/assets/9820176/365d6d8e-f99e-479a-bddf-2af0a3b15845)
-![PreAcquisition_2](https://github.com/mxcube/mxcubecore/assets/9820176/2f74af1f-508d-4c3e-a7e2-d507c554cce2)
-![Acquisition_2](https://github.com/mxcube/mxcubecore/assets/9820176/050c1771-9dc8-4ffb-8c94-a9c149596c8d)
-![PreDiffractometerCalibration](https://github.com/mxcube/mxcubecore/assets/9820176/0b4f44fa-d857-4b41-997b-e0dc0d3daf68)
+![PreDiffractometerCalibration](https://github.com/mxcube/mxcubecore/assets/9820176/60416fec-0d6d-45fc-bf06-b1c50ecaac63)
+
+
