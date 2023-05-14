@@ -1,4 +1,4 @@
-{
+~~~{
     "SCHEMA": {
         "definitions": {
             "strategy": [
@@ -270,4 +270,4 @@
         ],
         "ui:widget": "vertical_box"
     }
-}
+}~~~
