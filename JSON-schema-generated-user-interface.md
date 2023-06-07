@@ -11,12 +11,19 @@ I have done my best to follow the correct practice of using JSON schemas to spec
 The only really detailed documentation available is the Qt implementation, which serves as a worked example. The attached files show screenshots of the generated interfaces (with some examples of e.g. widget colouring), and the JSON schemas that generate them. The current implementation is found in the following files. The files in mxcubecore serve for both Qt and web interfaces, whereas the files on the Qt side would need to be reimplemented/replaced for a Web interface.
 
     • mxcubecore/HardwareObjects/GphlWorkflow.py
+
 This is the client, essentially. The calls to the user interface happen entirely within then two functions query_pre_strategy_params and query_collection_strategy. GphlWorkflow.py also contains (at module level) a number of functions ‘update_xyz’ that are imported from the GUI side and are called when a UI field is modified.
+
     • mxcubecore/utils/ui_communication.py
+
 This describes the AbstractValuesMap class, that serves as the interface between the mxcubecore and UI worlds. An instance of this class is returned from the UI as a source for the new values, and is also passed as the sole parameter to the update functions.
+
     • mxcubeqt/widgets/gphl_json_dialog.py
+
 This contains the function that is triggered by receiving the signal (‘gphlJsonParametersNeeded’), sets up the UI window with Continue button etc., and calls the function that creates the contained UI widgets.
+
     • mxcubeqt/widgets/jsonparamsgui.py
+
 This contains all the widgets, and the UI creation function (create_widgets) that transforms the input schemas to a UI. The top level widget, that implements the AbstractValuesMap. is the LayoutWidget class. Widgets include Layout widgets (VerticalBox, HorizontalBox, and ColumnGridWqidget for gridded layouts), standard widgets for primitive types, and SelectionTable. A multi-select version of selectionTable is still TBD.
 
 ## Attached Examples
