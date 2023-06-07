@@ -28,6 +28,8 @@ This contains all the widgets, and the UI creation function (create_widgets) tha
 
 ## Attached Examples
 
+The JSON schemas that give rise so the images shown here can be found in the github develop branch, in mxcubecore/doc/json_schema_gui.
+
 ### PreCharacterisation
 
 Called from query_pre_strategy_params
