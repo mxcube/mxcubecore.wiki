@@ -27,7 +27,7 @@ This contains all the widgets, and the UI creation function (create_widgets) tha
 
 The JSON schemas that give rise so the images shown here can be found in the mxcubecore repository, github develop branch, in mxcubecore/doc/json_schema_gui.
 
-NBNB TODO - these still need to be updated to match the altest refactoring
+NBNB TODO - these still need to be updated to match the latest refactoring
 
 ### PreCharacterisation
 
