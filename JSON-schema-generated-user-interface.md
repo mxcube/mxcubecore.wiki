@@ -87,7 +87,7 @@ The dose and dose budget fields are coloured yellow as a warning because after i
 
 Called from query_pre_strategy_params
 
-Note that cell parameters are editable in this version (and have been edited in the snapshot, most recent edit showing in orange).
+Note that cell parameters are editable in PreDiffractometerCalibration (unlike in the very similar PreCharacterisation popup) (and have been edited in the snapshot, most recent edit showing in orange).
 
 ![PreDiffractometerCalibration](https://github.com/mxcube/mxcubecore/assets/9820176/d126bbb1-7d90-4676-ad47-d1f63cc0fda2)
 
