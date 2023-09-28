@@ -58,7 +58,7 @@ Note that row 4 is selected automatically (row number shown in bold). Manually s
 ### Acquisition
 
 Called from query_collection_strategy
-![Acquisition_3](https://github.com/mxcube/mxcubecore/assets/9820176/26853bce-64a6-440b-9410-6f4d2a347fbc)
+![Acquisition](https://github.com/mxcube/mxcubecore/assets/9820176/29990f95-ac57-497e-b082-5e6e99e58ab3)
 
 
 
