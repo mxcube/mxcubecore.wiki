@@ -1,5 +1,19 @@
-Rasmus Fogh 20230514
-Updated 20230730, 20230927
+* Created: Rasmus Fogh 20230514
+* Updated: 20230730, 20230927
+* Deprecated: 20240116
+
+
+***
+> [!WARNING]  
+> This page is now deprecated.
+>
+> The up-to-date page can be found at:
+>
+> <https://mxcubecore.readthedocs.io/en/stable/dev/json-schema-generated-user-interface.html>
+
+***
+
+
 
 # JSON-schema generated user interface
 
