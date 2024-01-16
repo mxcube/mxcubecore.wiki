@@ -1,1 +1,0 @@
-This file was a mistake. Does anyone know how to delete WIKI entries?
